@@ -1,0 +1,18 @@
+[project]
+name = "secure-note"
+version = "1.0.0"
+description = "SecureNote CLI: A beginner-friendly local note manager demonstrating AI coding agent project rules."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "S"]
+ignore = ["S101"]
